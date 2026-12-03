@@ -7,9 +7,10 @@
   "plugins": [
     {
       "name": "spike-plugin",
-      "source": "./",
+      "source": "./spike-plugin",
       "description": "Minimal Cowork plugin with a single hello-world skill.",
-      "version": "0.1.0"
+      "version": "0.1.0",
+      "displayName": "Spike Plugin"
     }
   ]
 }

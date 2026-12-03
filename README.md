@@ -1,12 +1,12 @@
-# spike-plugin
+# spike-plugin marketplace
 
-Minimal Cowork / Claude Code plugin: one skill, `hello`, that returns a greeting
-to confirm the install works.
+Plugin marketplace hosting one plugin, [`spike-plugin`](spike-plugin/): a single
+`hello` skill that returns a greeting to confirm the install works.
 
 ## Install
 
-Cowork: upload `spike-plugin.plugin` from the GitHub release, or add this repo as
-a plugin marketplace.
+Cowork: add `derrickjudge/spike-plugin` as a plugin marketplace, then install
+**Spike Plugin**.
 
 Claude Code:
 
