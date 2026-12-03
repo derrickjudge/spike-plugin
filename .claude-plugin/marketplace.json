@@ -1,0 +1,15 @@
+{
+  "name": "derrickjudge-spike",
+  "description": "Personal marketplace hosting the spike-plugin hello-world plugin.",
+  "owner": {
+    "name": "derrickjudge"
+  },
+  "plugins": [
+    {
+      "name": "spike-plugin",
+      "source": "./",
+      "description": "Minimal Cowork plugin with a single hello-world skill.",
+      "version": "0.1.0"
+    }
+  ]
+}

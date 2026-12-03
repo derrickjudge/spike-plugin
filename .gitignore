@@ -1,0 +1,10 @@
+.DS_Store
+*.plugin
+.env
+.env.*
+*.pem
+*.key
+*.cer
+*.crt
+*.pfx
+*.p12

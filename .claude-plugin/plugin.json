@@ -1,0 +1,10 @@
+{
+  "name": "spike-plugin",
+  "version": "0.1.0",
+  "description": "Minimal Cowork plugin with a single hello-world skill.",
+  "author": {
+    "name": "derrickjudge"
+  },
+  "repository": "https://github.com/derrickjudge/spike-plugin",
+  "license": "MIT"
+}
